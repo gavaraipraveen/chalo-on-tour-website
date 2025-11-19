@@ -1,0 +1,26 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "static/img"
+public_folder: "/img"
+
+collections:
+  - name: "packages"
+    label: "Packages"
+    folder: "data/packages"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string" }
+      - { label: "Price", name: "price", widget: "string" }
+      - { label: "Days", name: "days", widget: "number" }
+      - { label: "Nights", name: "nights", widget: "number" }
+      - { label: "Location", name: "location", widget: "string" }
+      - { label: "WhatsApp Number (with country code, e.g. 9199...)", name: "whatsapp", widget: "string", required: false }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Short Description", name: "short_description", widget: "text" }
+      - { label: "Body / Details", name: "body", widget: "markdown" }
